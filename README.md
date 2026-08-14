@@ -309,6 +309,10 @@ This project was created to support a school winter ball where music playback an
 
 MQTT provided a lightweight way to send slide commands across the local network without requiring the presentation computer to run the Spotify integration itself.
 
+## License
+
+This project is licensed under the MIT License. See [LICENSE.md](LICENSE.md) for details.
+
 ## Author
 
 **Leon Stein**
