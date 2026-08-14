@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# PyInstaller / build output
+build/
+dist/
+*.spec
+*.exe
+
+# Spotify / application cache
+.cache
+.cache/
+.spotify_cache*
+.spotipy_cache*
+
+# Local configuration
+.env
+.env.*
+
+# Local song mapping
+songs.json
+
+# Keep public examples
+!.env.example
+!songs.example.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
